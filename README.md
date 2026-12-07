@@ -1,0 +1,2 @@
+# slate
+minimal text editor
